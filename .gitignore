@@ -9,4 +9,14 @@ wheels/
 # Virtual environments
 .venv
 
+# json
+*.json
 
+# log
+*.log
+
+# db
+*.db
+
+# environments
+.env
