@@ -1,0 +1,41 @@
+{
+  "filters": {
+    "pumpportal": {
+      "enabled": true,
+      "pool": {
+        "include": ["pump"]
+      },
+      "is_mayhem_mode": {
+        "exclude_if_true": true
+      },
+      "solAmount": {
+        "min": -1
+      }
+    },
+    "cluster": {
+      "enabled": true,
+      "protocol": {
+        "include": ["pump v1", "pump amm"],
+        "case_insensitive": true
+      },
+      "protocol_details.isMayhem": {
+        "exclude_if_true": true
+      },
+      "protocol_details.isOffchain": {
+        "exclude_if_true": false
+      }
+    },
+    "nats": {
+      "enabled": true,
+      "program": {
+        "include": ["pump"]
+      },
+      "mayhem_state": {
+        "exclude_if_value": "enabled"
+      },
+      "quote_mint": {
+        "exclude": ["EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"]
+      }
+    }
+  }
+}
